@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weight Gain with Ganny</title>
+    <style>
+        /* --- General Body and Container Styles --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+            
+            /* --- Background Image Section --- */
+            background-image: url('image..jpg'); 
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            
+            position: relative;
+        }
+
+        /* No overlay or blur, as requested */
+        .chatbot-container {
+            width: 100%;
+            max-width: 650px;
+            height: 90vh;
+            background: rgba(255, 255, 255, 0.2); /* Very subtle transparent background */
+            backdrop-filter: none; /* Removed blur effect */
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* --- Header Styles --- */
+        .chatbot-header {
+            background: linear-gradient(to right, #333, #1a1a1a);
+            color: #f0f0f0;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.8rem;
+            font-weight: bold;
+            border-bottom: 2px solid #555;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+            letter-spacing: 0.5px;
+        }
+        
+        /* --- Chat Messages Styles --- */
+        .chatbot-messages {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            background-color: transparent;
+        }
+        
+        .message {
+            margin-bottom: 15px;
+            display: flex;
+            animation: fadeIn 0.5s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .message.user {
+            justify-content: flex-end;
+        }
+        
+        .message.bot {
+            justify-content: flex-start;
+        }
+        
+        .message-bubble {
+            padding: 15px 20px;
+            border-radius: 25px;
+            max-width: 80%;
+            word-wrap: break-word;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+            line-height: 1.5;
+            font-size: 1.05rem;
+            /* Using solid backgrounds for readability */
+            background-color: rgba(255, 255, 255, 0.85);
+            color: #333;
+        }
+        
+        .message.user .message-bubble {
+            background-color: rgba(247, 169, 67, 0.85); /* Ganny's orange with transparency */
+            color: #fff;
+            border-bottom-right-radius: 8px;
+        }
+        
+        .message.bot .message-bubble {
+            background-color: rgba(60, 60, 60, 0.85); /* A solid, dark gray with transparency */
+            color: #fff;
+            border-bottom-left-radius: 8px;
+        }
+        
+        .initial-message {
+            text-align: center;
+            color: #ccc;
+            padding: 20px;
+            font-style: italic;
+            font-size: 1.1rem;
+            background-color: rgba(60, 60, 60, 0.7);
+            border-radius: 10px;
+            margin: 10px auto;
+            max-width: 80%;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+        }
+
+        /* --- Input Area Styles --- */
+        .chatbot-input-area {
+            padding: 20px;
+            border-top: 1px solid #444;
+            display: flex;
+            gap: 15px;
+            background-color: rgba(30, 30, 30, 0.95);
+        }
+        
+        .chatbot-input-area input {
+            flex: 1;
+            padding: 15px;
+            border: 1px solid #555;
+            border-radius: 30px;
+            background-color: #222;
+            color: #fff;
+            font-size: 1.05rem;
+            outline: none;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .chatbot-input-area input::placeholder {
+            color: #999;
+        }
+        
+        .chatbot-input-area input:focus {
+            border-color: #f7a943;
+            box-shadow: 0 0 0 3px rgba(247, 169, 67, 0.3);
+        }
+        
+        .chatbot-input-area button {
+            padding: 15px 25px;
+            background-color: #f7a943;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 1.05rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+        }
+        
+        .chatbot-input-area button:hover {
+            background-color: #e08b2c;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+        }
+        .chatbot-input-area button:active {
+            transform: translateY(0);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        }
+
+        /* --- Scrollbar Styles --- */
+        .chatbot-messages::-webkit-scrollbar {
+            width: 8px;
+        }
+        .chatbot-messages::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+        .chatbot-messages::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="chatbot-container">
+        <div class="chatbot-header">
+            Weight Gain with Ganny 👵
+        </div>
+        <div class="chatbot-messages">
+            <div class="initial-message">
+                Hello kanna🥰! I'm Granny. How can I help you on your weight gain journey today?
+            </div>
+        </div>
+        <div class="chatbot-input-area">
+            <input type="text" placeholder="Ask Ganny something..." autofocus>
+            <button>Send</button>
+        </div>
+    </div>
+
+    <script>
+        // --- The JavaScript Logic ---
+        const messagesContainer = document.querySelector('.chatbot-messages');
+        const inputField = document.querySelector('.chatbot-input-area input');
+        const sendButton = document.querySelector('.chatbot-input-area button');
+
+        // ⚠️ REPLACE THIS URL WITH YOUR LIVE BACKEND URL from Ngrok or a cloud service like Render
+        const API_URL = 'http://localhost:5000/chatbot'; 
+
+        function sendMessage() {
+            const messageText = inputField.value.trim();
+            if (messageText === '') return;
+
+            // Add user's message to the chat
+            addMessage('user', messageText);
+            inputField.value = '';
+
+            // Scroll to the bottom
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+
+            // Show a "typing" message while waiting for a response
+            const typingMessage = addMessage('bot', 'Granny is thinking...');
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+            
+            // Send the message to your backend
+            fetch(API_URL, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ message: messageText }),
+            })
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                return response.json();
+            })
+            .then(data => {
+                // Remove the "typing" message and show the real response
+                messagesContainer.removeChild(typingMessage);
+                addMessage('bot', data.reply);
+                messagesContainer.scrollTop = messagesContainer.scrollHeight;
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                messagesContainer.removeChild(typingMessage);
+                addMessage('bot', "Oh dear, I'm having trouble connecting right now. Please try again.");
+                messagesContainer.scrollTop = messagesContainer.scrollHeight;
+            });
+        }
+
+        function addMessage(sender, text) {
+            const messageElement = document.createElement('div');
+            messageElement.classList.add('message', sender);
+            
+            const bubble = document.createElement('div');
+            bubble.classList.add('message-bubble');
+            bubble.textContent = text;
+            
+            messageElement.appendChild(bubble);
+            messagesContainer.appendChild(messageElement);
+            return messageElement;
+        }
+
+        // Event listeners for sending messages
+        sendButton.addEventListener('click', sendMessage);
+        inputField.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        });
+    </script>
+
+</body>
+</html>

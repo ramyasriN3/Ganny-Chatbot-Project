@@ -1,0 +1,1500 @@
+Meal_Time,Meal_Name,Ingredients,Age,Diet_Type,Weight_kg,Height_cm,Calories_kcal,Warning
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",33,Vegetarian,66,140,498,Avoid for diabetic patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",37,Vegan,70,173,501,Avoid for diabetic patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",17,Vegetarian,73,170,522,Not suitable for nut allergy patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",40,Vegetarian,77,162,308,Not suitable for nut allergy patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",17,Vegan,63,162,376,Not suitable for nut allergy patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",30,Vegan,68,161,327,Avoid for diabetic patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",32,Vegan,72,165,426,Avoid for diabetic patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",45,Non-Veg,76,165,436,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",54,Vegetarian,61,160,488,Avoid for diabetic patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",21,Vegan,66,170,574,Avoid for diabetic patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",22,Vegetarian,41,155,535,Not suitable for nut allergy patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",19,Non-Veg,58,143,421,Avoid for high cholesterol patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",44,Non-Veg,79,169,379,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",29,Vegetarian,50,146,525,non
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",44,Vegan,63,166,431,non
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",36,Vegan,78,159,523,non
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",28,Vegetarian,41,166,569,Avoid for diabetic patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",34,Non-Veg,71,147,343,Avoid for high cholesterol patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",29,Vegan,71,180,572,non
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",29,Non-Veg,62,141,576,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",37,Non-Veg,62,152,466,Avoid for high cholesterol patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",50,Non-Veg,53,143,566,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",40,Vegan,61,167,332,Not suitable for nut allergy patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",53,Vegan,45,178,542,non
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",39,Non-Veg,59,140,507,Avoid for high cholesterol patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",23,Vegan,77,168,582,non
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",36,Non-Veg,59,156,471,Avoid for high cholesterol patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",15,Vegan,61,174,501,Avoid for diabetic patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",46,Vegetarian,79,179,512,non
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",54,Vegetarian,49,143,571,non
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",16,Vegan,74,145,413,non
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",58,Vegan,70,172,370,Avoid for diabetic patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",17,Non-Veg,42,163,447,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",18,Vegetarian,62,153,303,Avoid for diabetic patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",60,Non-Veg,41,161,482,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",25,Non-Veg,48,163,311,Avoid for high cholesterol patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",27,Vegetarian,66,140,446,May not be suitable for kids under 10
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",51,Vegetarian,74,148,304,May not be suitable for kids under 10
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",54,Vegan,60,177,318,Not suitable for nut allergy patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",34,Vegetarian,40,154,419,Not suitable for nut allergy patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",34,Vegan,69,160,410,Avoid for diabetic patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",41,Non-Veg,73,158,301,Avoid for high cholesterol patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",34,Vegetarian,68,141,469,non
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",57,Vegan,66,153,463,May not be suitable for kids under 10
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",32,Non-Veg,45,170,321,Avoid for high cholesterol patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",57,Vegan,67,164,449,Avoid for diabetic patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",43,Vegetarian,65,176,485,Not suitable for nut allergy patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",35,Vegan,52,162,411,Avoid for diabetic patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",27,Vegetarian,79,155,588,May not be suitable for kids under 10
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",35,Non-Veg,59,167,594,Avoid for high cholesterol patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",45,Non-Veg,75,175,316,Avoid for high cholesterol patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",40,Vegan,44,167,362,non
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",26,Vegetarian,79,171,386,May not be suitable for kids under 10
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",26,Vegetarian,66,180,542,May not be suitable for kids under 10
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",49,Vegetarian,48,174,447,non
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",53,Vegetarian,42,166,311,non
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",55,Vegan,43,154,515,May not be suitable for kids under 10
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",57,Vegan,58,151,540,Avoid for diabetic patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",27,Vegetarian,51,155,480,Avoid for diabetic patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",52,Non-Veg,59,156,390,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",15,Non-Veg,48,142,501,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",16,Non-Veg,60,156,489,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",23,Vegetarian,63,164,578,non
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",16,Vegetarian,51,141,452,May not be suitable for kids under 10
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",58,Vegetarian,43,159,594,May not be suitable for kids under 10
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",32,Non-Veg,65,177,385,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",26,Vegan,69,147,408,Not suitable for nut allergy patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",56,Non-Veg,65,150,460,Avoid for high cholesterol patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",27,Vegan,43,162,353,Avoid for diabetic patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",16,Vegan,72,176,396,Avoid for diabetic patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",49,Vegan,62,173,342,Not suitable for nut allergy patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",52,Non-Veg,51,146,558,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",16,Vegetarian,72,163,493,non
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",34,Non-Veg,44,177,477,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",48,Non-Veg,75,164,362,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",16,Vegan,45,140,476,Not suitable for nut allergy patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",47,Non-Veg,60,154,429,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",23,Non-Veg,68,147,520,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",31,Non-Veg,56,178,329,Avoid for high cholesterol patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",27,Vegetarian,67,158,349,Not suitable for nut allergy patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",32,Vegetarian,73,154,569,Avoid for diabetic patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",23,Vegan,61,147,365,Not suitable for nut allergy patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",37,Vegetarian,58,145,564,non
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",27,Vegan,79,150,303,Avoid for diabetic patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",18,Non-Veg,69,166,309,Avoid for high cholesterol patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",25,Vegan,72,160,464,non
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",38,Vegan,60,141,455,non
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",31,Non-Veg,60,142,403,Avoid for high cholesterol patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",25,Vegetarian,54,157,513,Not suitable for nut allergy patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",17,Non-Veg,80,179,388,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",29,Non-Veg,52,148,484,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",22,Non-Veg,56,169,473,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",27,Non-Veg,70,153,400,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",50,Vegan,61,161,441,Not suitable for nut allergy patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",33,Non-Veg,58,141,444,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",21,Non-Veg,49,149,531,Avoid for high cholesterol patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",32,Vegetarian,64,160,348,non
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",39,Vegetarian,79,142,522,non
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",37,Non-Veg,40,148,394,Avoid for high cholesterol patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",40,Vegetarian,40,178,350,Not suitable for nut allergy patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",53,Vegan,80,165,555,non
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",34,Vegan,72,143,326,Avoid for diabetic patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",37,Vegetarian,40,142,491,Avoid for diabetic patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",51,Vegetarian,42,159,457,Avoid for diabetic patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",36,Vegetarian,63,177,578,non
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",21,Vegan,62,161,323,non
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",56,Non-Veg,49,156,573,Avoid for high cholesterol patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",53,Vegetarian,70,140,321,May not be suitable for kids under 10
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",33,Vegan,42,152,376,Avoid for diabetic patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",35,Non-Veg,69,159,317,Avoid for high cholesterol patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",59,Non-Veg,51,151,315,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",50,Vegetarian,80,158,576,Avoid for diabetic patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",51,Vegetarian,45,171,514,Avoid for diabetic patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",31,Vegetarian,53,160,380,Not suitable for nut allergy patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",27,Non-Veg,53,161,439,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",43,Vegan,66,153,468,Not suitable for nut allergy patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",40,Vegan,59,178,463,non
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",50,Vegan,80,158,492,non
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",30,Vegetarian,78,141,428,Avoid for diabetic patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",37,Non-Veg,46,167,490,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",55,Vegetarian,73,175,445,Avoid for diabetic patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",25,Non-Veg,44,164,412,Avoid for high cholesterol patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",43,Vegan,60,167,363,non
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",18,Vegetarian,42,159,582,Avoid for diabetic patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",51,Vegetarian,41,163,460,Avoid for diabetic patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",39,Non-Veg,78,141,520,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",55,Vegetarian,72,143,419,non
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",34,Vegetarian,70,156,577,non
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",29,Vegetarian,45,156,375,May not be suitable for kids under 10
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",39,Non-Veg,72,158,340,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",19,Vegetarian,64,161,492,Avoid for diabetic patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",52,Vegan,59,164,550,Avoid for diabetic patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",56,Vegetarian,65,173,367,non
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",41,Non-Veg,54,148,339,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",46,Vegetarian,55,175,551,Avoid for diabetic patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",58,Vegan,48,165,468,Not suitable for nut allergy patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",23,Vegetarian,64,158,451,Not suitable for nut allergy patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",31,Non-Veg,60,153,578,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",52,Vegetarian,51,176,581,non
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",30,Non-Veg,53,180,566,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",56,Non-Veg,42,145,557,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",35,Vegan,47,155,430,Not suitable for nut allergy patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",33,Vegetarian,79,143,304,Avoid for diabetic patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",22,Vegan,69,155,544,non
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",26,Vegan,67,144,364,May not be suitable for kids under 10
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",43,Vegetarian,40,156,377,Not suitable for nut allergy patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",39,Vegan,68,178,458,May not be suitable for kids under 10
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",54,Non-Veg,64,149,300,Avoid for high cholesterol patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",39,Vegan,42,159,515,May not be suitable for kids under 10
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",59,Vegetarian,71,142,535,Not suitable for nut allergy patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",49,Non-Veg,59,166,401,Avoid for high cholesterol patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",57,Non-Veg,78,161,477,Avoid for high cholesterol patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",28,Vegan,40,176,550,Avoid for diabetic patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",28,Vegan,61,179,578,May not be suitable for kids under 10
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",38,Vegan,40,142,437,May not be suitable for kids under 10
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",59,Non-Veg,42,168,457,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",42,Non-Veg,42,149,522,Avoid for high cholesterol patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",50,Non-Veg,48,180,308,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",37,Non-Veg,44,165,567,Avoid for high cholesterol patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",60,Vegetarian,75,152,456,May not be suitable for kids under 10
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",50,Vegan,68,154,523,Not suitable for nut allergy patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",29,Vegan,80,145,338,May not be suitable for kids under 10
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",53,Vegetarian,56,156,397,Not suitable for nut allergy patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",49,Vegetarian,69,174,460,non
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",60,Vegetarian,63,163,509,May not be suitable for kids under 10
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",51,Vegan,40,166,504,May not be suitable for kids under 10
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",48,Non-Veg,67,172,317,Avoid for high cholesterol patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",15,Vegan,72,159,492,May not be suitable for kids under 10
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",32,Vegetarian,66,178,489,non
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",37,Non-Veg,71,164,475,Avoid for high cholesterol patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",55,Vegan,40,148,436,May not be suitable for kids under 10
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",57,Non-Veg,50,148,388,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",45,Vegan,56,148,471,Not suitable for nut allergy patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",30,Vegan,74,141,304,Not suitable for nut allergy patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",37,Vegan,45,178,371,Not suitable for nut allergy patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",48,Vegetarian,57,140,321,Not suitable for nut allergy patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",32,Vegetarian,56,157,428,Not suitable for nut allergy patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",15,Vegan,69,179,343,May not be suitable for kids under 10
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",54,Vegan,70,167,580,May not be suitable for kids under 10
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",33,Vegan,44,171,545,Avoid for diabetic patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",16,Vegetarian,51,178,486,Avoid for diabetic patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",45,Non-Veg,69,150,550,Avoid for high cholesterol patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",47,Non-Veg,69,179,556,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",24,Vegetarian,55,166,537,non
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",45,Vegan,40,172,557,Avoid for diabetic patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",51,Non-Veg,77,169,431,Avoid for high cholesterol patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",19,Vegetarian,43,180,451,May not be suitable for kids under 10
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",30,Vegetarian,52,170,476,non
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",44,Vegan,65,144,498,Avoid for diabetic patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",40,Vegan,75,166,446,May not be suitable for kids under 10
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",59,Non-Veg,75,163,589,Avoid for high cholesterol patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",34,Vegetarian,75,152,538,Not suitable for nut allergy patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",49,Vegan,53,142,306,May not be suitable for kids under 10
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",48,Vegetarian,64,156,540,May not be suitable for kids under 10
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",55,Vegetarian,42,175,499,Avoid for diabetic patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",44,Vegetarian,72,164,479,non
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",51,Vegetarian,50,155,534,May not be suitable for kids under 10
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",35,Vegan,66,166,454,Avoid for diabetic patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",38,Vegan,46,143,385,non
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",47,Vegetarian,66,143,487,May not be suitable for kids under 10
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",52,Non-Veg,72,180,358,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",59,Vegetarian,53,148,561,Avoid for diabetic patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",47,Vegan,76,174,577,Avoid for diabetic patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",26,Vegan,65,168,369,Not suitable for nut allergy patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",56,Non-Veg,58,149,474,Avoid for high cholesterol patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",38,Non-Veg,62,178,431,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",57,Non-Veg,72,154,557,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",20,Non-Veg,67,151,436,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",28,Non-Veg,79,158,321,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",46,Vegetarian,76,158,384,Avoid for diabetic patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",46,Vegetarian,59,163,368,non
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",59,Vegan,41,141,354,non
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",39,Vegetarian,68,150,578,Not suitable for nut allergy patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",40,Non-Veg,68,142,373,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",35,Vegetarian,68,141,372,Avoid for diabetic patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",48,Vegetarian,57,180,398,non
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",48,Non-Veg,66,173,585,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",17,Vegetarian,59,148,346,non
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",42,Vegetarian,72,161,346,Not suitable for nut allergy patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",60,Vegan,41,173,348,Avoid for diabetic patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",57,Vegetarian,57,150,330,May not be suitable for kids under 10
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",28,Vegetarian,68,142,434,Avoid for diabetic patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",32,Vegan,50,160,471,May not be suitable for kids under 10
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",49,Vegetarian,47,152,376,non
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",21,Vegetarian,65,162,382,non
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",60,Vegetarian,42,165,501,Not suitable for nut allergy patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",33,Vegan,51,174,316,Avoid for diabetic patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",21,Vegetarian,44,145,521,May not be suitable for kids under 10
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",37,Non-Veg,65,152,378,Avoid for high cholesterol patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",48,Vegetarian,64,154,354,non
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",28,Vegan,48,174,396,Avoid for diabetic patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",43,Vegetarian,76,153,489,Not suitable for nut allergy patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",39,Vegan,70,162,571,Avoid for diabetic patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",36,Non-Veg,57,177,461,Avoid for high cholesterol patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",32,Non-Veg,44,179,535,Avoid for high cholesterol patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",46,Vegetarian,70,175,430,non
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",17,Non-Veg,67,149,347,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",19,Vegetarian,80,174,511,non
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",32,Vegan,63,160,532,Avoid for diabetic patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",38,Non-Veg,54,158,586,Avoid for high cholesterol patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",31,Vegan,42,143,570,May not be suitable for kids under 10
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",40,Vegetarian,62,160,357,Avoid for diabetic patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",18,Vegetarian,59,150,514,non
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",19,Vegetarian,74,146,583,non
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",32,Vegan,57,145,434,Avoid for diabetic patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",50,Non-Veg,52,168,330,Avoid for high cholesterol patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",46,Non-Veg,65,166,494,Avoid for high cholesterol patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",50,Vegetarian,54,150,467,May not be suitable for kids under 10
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",26,Non-Veg,59,162,415,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",38,Vegetarian,52,151,477,Avoid for diabetic patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",15,Vegan,50,154,511,May not be suitable for kids under 10
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",32,Non-Veg,65,169,447,Avoid for high cholesterol patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",21,Non-Veg,40,162,401,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",38,Vegetarian,78,153,406,Avoid for diabetic patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",25,Vegan,41,168,600,non
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",23,Vegetarian,67,167,419,non
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",30,Vegan,50,151,343,non
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",58,Vegetarian,45,171,580,May not be suitable for kids under 10
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",38,Non-Veg,41,175,373,Avoid for high cholesterol patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",23,Vegan,66,152,370,non
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",18,Non-Veg,58,145,326,Avoid for high cholesterol patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",59,Vegan,63,153,560,May not be suitable for kids under 10
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",35,Vegetarian,58,176,521,non
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",35,Vegetarian,75,155,363,non
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",45,Non-Veg,65,159,442,Avoid for high cholesterol patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",36,Non-Veg,70,167,506,Avoid for high cholesterol patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",58,Non-Veg,74,168,307,Avoid for high cholesterol patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",19,Non-Veg,66,180,489,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",45,Vegetarian,73,168,318,Avoid for diabetic patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",34,Non-Veg,59,150,582,Avoid for high cholesterol patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",29,Vegetarian,61,177,551,non
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",50,Vegan,44,168,313,Avoid for diabetic patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",36,Vegan,65,176,509,Avoid for diabetic patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",50,Vegan,48,147,425,Not suitable for nut allergy patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",33,Vegetarian,80,158,593,non
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",32,Non-Veg,54,169,381,Avoid for high cholesterol patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",23,Non-Veg,46,155,398,Avoid for high cholesterol patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",29,Vegan,61,159,393,May not be suitable for kids under 10
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",37,Vegetarian,66,165,500,non
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",32,Vegan,43,172,557,Not suitable for nut allergy patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",29,Vegetarian,59,167,400,Avoid for diabetic patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",32,Vegetarian,54,145,597,Avoid for diabetic patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",49,Vegetarian,60,169,343,non
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",53,Vegan,49,147,413,non
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",44,Vegetarian,50,162,454,May not be suitable for kids under 10
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",31,Non-Veg,73,171,331,Avoid for high cholesterol patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",39,Vegetarian,49,174,520,Not suitable for nut allergy patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",43,Non-Veg,80,174,318,Avoid for high cholesterol patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",60,Vegetarian,54,153,476,non
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",44,Non-Veg,57,173,392,Avoid for high cholesterol patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",39,Non-Veg,55,168,349,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",57,Non-Veg,78,144,570,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",15,Non-Veg,73,171,521,Avoid for high cholesterol patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",18,Non-Veg,63,173,442,Avoid for high cholesterol patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",35,Vegan,67,165,542,Avoid for diabetic patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",17,Non-Veg,67,164,554,Avoid for high cholesterol patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",50,Non-Veg,42,176,558,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",44,Vegan,73,178,595,Not suitable for nut allergy patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",47,Vegan,48,170,455,May not be suitable for kids under 10
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",46,Vegan,75,141,495,Not suitable for nut allergy patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",41,Vegetarian,40,167,541,Avoid for diabetic patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",51,Non-Veg,70,170,327,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",56,Vegan,80,159,553,Not suitable for nut allergy patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",50,Vegetarian,45,160,384,Not suitable for nut allergy patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",48,Vegan,77,146,380,Avoid for diabetic patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",25,Vegan,78,144,536,non
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",52,Non-Veg,61,143,495,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",19,Vegan,74,160,344,Not suitable for nut allergy patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",32,Non-Veg,71,149,366,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",20,Vegetarian,42,170,369,non
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",42,Vegan,68,171,394,May not be suitable for kids under 10
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",26,Non-Veg,46,147,497,Avoid for high cholesterol patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",52,Vegan,52,166,471,Avoid for diabetic patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",24,Vegan,65,176,374,Avoid for diabetic patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",21,Vegan,73,162,376,Avoid for diabetic patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",53,Vegetarian,62,161,453,Avoid for diabetic patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",57,Non-Veg,58,148,490,Avoid for high cholesterol patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",16,Vegan,50,148,485,May not be suitable for kids under 10
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",26,Non-Veg,56,157,439,Avoid for high cholesterol patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",25,Vegetarian,46,158,363,non
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",32,Non-Veg,63,173,490,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",58,Vegan,49,163,379,Not suitable for nut allergy patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",16,Vegetarian,48,173,418,Avoid for diabetic patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",60,Vegan,62,146,549,Avoid for diabetic patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",35,Vegan,45,166,539,Avoid for diabetic patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",36,Vegan,70,166,493,Avoid for diabetic patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",22,Vegan,72,170,547,non
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",49,Vegetarian,41,164,566,non
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",60,Non-Veg,69,149,502,Avoid for high cholesterol patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",32,Vegan,41,151,595,Avoid for diabetic patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",46,Vegan,53,148,325,Not suitable for nut allergy patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",46,Vegetarian,47,160,336,Not suitable for nut allergy patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",15,Vegetarian,67,162,491,Not suitable for nut allergy patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",48,Vegan,64,153,346,non
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",32,Non-Veg,61,158,513,Avoid for high cholesterol patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",50,Vegetarian,47,151,529,May not be suitable for kids under 10
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",35,Vegan,73,143,309,May not be suitable for kids under 10
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",48,Vegan,48,176,432,Avoid for diabetic patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",21,Vegetarian,44,148,315,non
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",57,Non-Veg,58,161,368,Avoid for high cholesterol patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",16,Vegetarian,45,173,438,non
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",44,Vegan,66,158,383,Not suitable for nut allergy patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",24,Vegetarian,65,163,399,Avoid for diabetic patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",49,Vegetarian,65,154,546,May not be suitable for kids under 10
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",29,Non-Veg,43,154,524,Avoid for high cholesterol patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",23,Vegan,80,146,599,non
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",51,Non-Veg,65,168,513,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",36,Non-Veg,44,141,361,Avoid for high cholesterol patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",24,Vegan,54,174,316,Avoid for diabetic patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",58,Vegan,77,164,314,non
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",56,Non-Veg,57,157,360,Avoid for high cholesterol patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",45,Vegetarian,60,140,572,May not be suitable for kids under 10
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",16,Vegan,79,177,594,non
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",50,Non-Veg,75,178,485,Avoid for high cholesterol patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",45,Vegan,70,171,568,non
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",19,Non-Veg,60,157,311,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",52,Vegetarian,70,148,418,Avoid for diabetic patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",27,Vegan,71,170,385,Avoid for diabetic patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",22,Vegan,46,142,428,Not suitable for nut allergy patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",41,Non-Veg,73,171,314,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",33,Vegetarian,54,170,327,Avoid for diabetic patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",59,Vegan,49,155,360,non
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",28,Vegetarian,40,160,348,Not suitable for nut allergy patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",59,Non-Veg,47,174,558,Avoid for high cholesterol patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",24,Vegetarian,77,169,464,May not be suitable for kids under 10
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",20,Vegan,49,147,479,non
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",29,Vegan,71,164,387,Avoid for diabetic patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",26,Vegetarian,53,140,539,May not be suitable for kids under 10
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",53,Vegetarian,60,142,349,Not suitable for nut allergy patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",47,Vegetarian,59,146,394,May not be suitable for kids under 10
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",27,Non-Veg,53,151,419,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",25,Vegan,63,150,339,Not suitable for nut allergy patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",44,Non-Veg,68,167,476,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",22,Non-Veg,59,147,583,Avoid for high cholesterol patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",49,Vegetarian,78,176,418,May not be suitable for kids under 10
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",56,Vegetarian,75,165,557,non
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",56,Non-Veg,69,150,395,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",19,Vegetarian,43,165,519,Avoid for diabetic patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",59,Non-Veg,70,177,374,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",36,Vegetarian,66,176,396,Avoid for diabetic patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",29,Vegan,40,179,455,Avoid for diabetic patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",24,Vegetarian,75,140,469,non
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",21,Vegetarian,61,160,310,May not be suitable for kids under 10
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",45,Vegetarian,47,176,551,Not suitable for nut allergy patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",33,Vegetarian,60,170,369,non
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",48,Non-Veg,45,173,466,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",26,Non-Veg,52,164,432,Avoid for high cholesterol patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",27,Non-Veg,55,179,473,Avoid for high cholesterol patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",53,Non-Veg,60,176,409,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",46,Vegetarian,73,164,539,Avoid for diabetic patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",59,Vegan,48,156,486,Not suitable for nut allergy patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",33,Vegan,44,180,375,Not suitable for nut allergy patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",31,Non-Veg,51,157,418,Avoid for high cholesterol patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",38,Vegan,61,170,469,Avoid for diabetic patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",17,Vegetarian,44,169,543,non
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",48,Non-Veg,70,176,591,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",53,Vegetarian,61,159,345,non
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",26,Non-Veg,78,176,431,Avoid for high cholesterol patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",29,Non-Veg,57,178,471,Avoid for high cholesterol patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",57,Vegan,61,146,553,Avoid for diabetic patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",20,Vegetarian,60,158,574,Avoid for diabetic patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",39,Vegan,55,155,410,Not suitable for nut allergy patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",54,Non-Veg,48,161,486,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",29,Non-Veg,74,149,455,Avoid for high cholesterol patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",51,Vegetarian,66,150,533,non
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",43,Non-Veg,52,145,449,Avoid for high cholesterol patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",26,Vegan,64,172,531,Avoid for diabetic patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",58,Vegetarian,41,171,439,non
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",46,Vegetarian,70,179,552,non
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",29,Vegan,57,176,599,Not suitable for nut allergy patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",35,Vegetarian,54,167,535,Not suitable for nut allergy patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",60,Vegetarian,53,167,445,non
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",31,Vegetarian,71,148,328,Avoid for diabetic patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",25,Vegetarian,75,167,333,May not be suitable for kids under 10
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",52,Vegetarian,41,154,337,May not be suitable for kids under 10
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",45,Vegetarian,70,158,497,non
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",52,Vegan,42,173,466,May not be suitable for kids under 10
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",49,Non-Veg,73,147,597,Avoid for high cholesterol patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",42,Vegan,53,152,506,Not suitable for nut allergy patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",53,Non-Veg,56,145,370,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",56,Non-Veg,75,157,574,Avoid for high cholesterol patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",49,Non-Veg,51,153,382,Avoid for high cholesterol patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",23,Non-Veg,59,179,562,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",37,Vegetarian,57,141,426,non
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",30,Non-Veg,65,173,316,Avoid for high cholesterol patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",44,Non-Veg,56,179,419,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",35,Vegetarian,70,143,541,Avoid for diabetic patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",48,Vegetarian,46,160,506,Not suitable for nut allergy patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",49,Vegan,54,155,470,Not suitable for nut allergy patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",39,Vegan,49,176,356,Avoid for diabetic patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",50,Non-Veg,43,153,407,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",51,Non-Veg,65,151,518,Avoid for high cholesterol patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",47,Non-Veg,74,141,528,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",45,Non-Veg,47,153,459,Avoid for high cholesterol patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",37,Vegetarian,42,163,344,non
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",21,Vegetarian,48,170,549,non
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",15,Vegan,61,162,325,Not suitable for nut allergy patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",60,Vegan,74,150,596,non
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",27,Vegan,55,160,405,Avoid for diabetic patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",44,Vegan,53,151,598,non
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",42,Vegetarian,80,170,492,May not be suitable for kids under 10
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",21,Vegetarian,72,162,424,May not be suitable for kids under 10
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",58,Vegetarian,59,148,313,non
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",28,Vegetarian,50,172,518,Not suitable for nut allergy patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",51,Non-Veg,46,149,497,Avoid for high cholesterol patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",60,Vegan,56,171,591,non
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",33,Vegetarian,52,161,503,Avoid for diabetic patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",24,Vegan,49,144,350,Avoid for diabetic patients
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",22,Vegetarian,56,179,441,non
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",29,Vegan,56,167,490,Avoid for diabetic patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",31,Non-Veg,62,177,501,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",45,Non-Veg,60,158,418,Avoid for high cholesterol patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",28,Vegan,74,159,439,Avoid for diabetic patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",52,Vegan,45,178,360,non
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",41,Vegetarian,63,166,317,non
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",22,Non-Veg,52,147,544,Avoid for high cholesterol patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",57,Vegetarian,57,141,490,Not suitable for nut allergy patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",45,Non-Veg,52,157,570,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",45,Non-Veg,45,166,365,Avoid for high cholesterol patients
+Breakfast,Egg Ragi Dosa,"Finger Millet Flour, Egg, Fenugreek Seeds",60,Non-Veg,71,156,429,Avoid for high cholesterol patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",16,Vegan,50,164,354,May not be suitable for kids under 10
+Breakfast,Red Rice Upma,"Red Rice, Pumpkin Seeds, Carrot",42,Vegetarian,63,160,393,non
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",46,Vegan,56,166,555,May not be suitable for kids under 10
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",53,Vegan,64,157,325,Not suitable for nut allergy patients
+Breakfast,Avocado Millet Toast,"Avocado, Pearl Millet Bread, Walnut",51,Vegan,64,141,461,Not suitable for nut allergy patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",40,Vegetarian,56,166,410,May not be suitable for kids under 10
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",40,Non-Veg,67,169,572,Avoid for high cholesterol patients
+Breakfast,Sweet Potato Idli,"Sweet Potato, Foxtail Millet Flour, Fenugreek Seeds",22,Vegetarian,40,159,350,May not be suitable for kids under 10
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",19,Vegetarian,76,179,516,Avoid for diabetic patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",52,Non-Veg,60,174,504,Avoid for high cholesterol patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",52,Vegan,55,164,413,Avoid for diabetic patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",27,Non-Veg,70,177,312,Avoid for high cholesterol patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",43,Vegan,41,142,472,Avoid for diabetic patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",26,Non-Veg,62,144,407,Avoid for high cholesterol patients
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",38,Vegan,63,166,581,Avoid for diabetic patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",52,Vegetarian,41,152,574,Avoid for diabetic patients
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",40,Vegan,47,162,308,non
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",57,Non-Veg,66,167,450,Avoid for high cholesterol patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",50,Vegan,57,147,507,Avoid for diabetic patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",40,Non-Veg,70,151,365,Avoid for high cholesterol patients
+Breakfast,Jackfruit Smoothie,"Jackfruit, Dates, Almonds, Coconut",34,Vegan,73,179,408,Avoid for diabetic patients
+Breakfast,Chicken Millet Upma,"Chicken, Foxtail Millet, Ginger",45,Non-Veg,65,154,576,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",50,Vegetarian,76,170,356,non
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",26,Vegetarian,45,153,353,Avoid for diabetic patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",46,Vegetarian,52,147,569,non
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",35,Non-Veg,63,169,419,Avoid for high cholesterol patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",25,Vegetarian,59,165,307,Not suitable for nut allergy patients
+Breakfast,Fish Curry with Red Rice Idiyappam,"Fish, Red Rice, Coconut",52,Non-Veg,53,168,543,Avoid for high cholesterol patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",32,Non-Veg,51,163,511,Avoid for high cholesterol patients
+Breakfast,Kodo Millet Pancake with Peanuts,"Kodo Millet Flour, Boiled Potato, Peanut Powder, Carrot, Cabbage",48,Vegetarian,52,140,470,non
+Breakfast,Mango Foxtail Bowl,"Mango, Foxtail Millet, Sunflower Seeds",58,Vegan,53,166,595,non
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",41,Non-Veg,67,169,363,Avoid for high cholesterol patients
+Breakfast,Little Millet Porridge,"Little Millet, Dates, Almonds",34,Vegetarian,72,177,535,Avoid for diabetic patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",25,Vegan,50,140,350,May not be suitable for kids under 10
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",18,Non-Veg,71,172,415,Avoid for high cholesterol patients
+Breakfast,Pumpkin Little Millet Porridge,"Pumpkin, Little Millet, Figs",57,Vegan,65,172,456,May not be suitable for kids under 10
+Breakfast,Ragi Banana Pancake,"Finger Millet Flour, Banana, Walnut, Raisins",45,Vegan,64,156,562,Avoid for diabetic patients
+Breakfast,Navara Rice Pongal,"Navara Rice, Moong Dal, Cashews, Cumin",59,Vegetarian,58,149,362,Not suitable for nut allergy patients
+Breakfast,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",24,Non-Veg,51,152,434,Avoid for high cholesterol patients
+Breakfast,Chicken Brown Rice Pongal,"Chicken, Brown Rice, Cumin",52,Non-Veg,46,161,553,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",12,Vegetarian,50,137,502,Not suitable for lactose intolerant patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",26,Vegetarian,37,171,368,Not suitable for lactose intolerant patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",35,Vegan,75,130,552,non
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",47,Non-Veg,73,147,634,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",46,Vegetarian,68,131,689,Not suitable for lactose intolerant patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",30,Vegan,55,155,412,Avoid for gastric patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",17,Vegan,75,135,655,Avoid for gastric patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",12,Non-Veg,59,157,507,Avoid for high cholesterol patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",59,Non-Veg,52,154,448,Avoid for high cholesterol patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",39,Vegan,29,164,508,non
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",49,Vegan,16,129,688,Avoid for gastric patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",54,Vegetarian,38,123,658,Not suitable for lactose intolerant patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",29,Vegan,70,129,514,Avoid for gastric patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",33,Non-Veg,61,155,379,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",23,Non-Veg,42,130,478,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",55,Vegetarian,65,152,537,Not suitable for lactose intolerant patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",52,Non-Veg,32,121,666,Avoid for high cholesterol patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",51,Non-Veg,21,131,413,Avoid for high cholesterol patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",46,Non-Veg,45,171,521,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",15,Vegetarian,60,180,646,Not suitable for lactose intolerant patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",33,Non-Veg,15,134,667,Avoid for high cholesterol patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",9,Non-Veg,50,134,638,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",38,Vegetarian,62,143,695,Not suitable for lactose intolerant patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",24,Vegan,54,139,519,non
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",29,Vegetarian,66,131,456,non
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",10,Vegetarian,21,121,654,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",33,Non-Veg,72,157,625,Avoid for high cholesterol patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",53,Vegan,33,179,483,Avoid for gastric patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",57,Vegan,72,156,526,non
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",55,Vegetarian,41,120,682,non
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",32,Vegan,70,135,505,Avoid for gastric patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",12,Non-Veg,39,157,388,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",51,Non-Veg,75,185,540,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",47,Vegan,40,153,488,non
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",25,Vegan,24,168,637,non
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",23,Vegan,48,168,592,Avoid for gastric patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",21,Vegetarian,27,166,496,Not suitable for nut allergy patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",9,Vegetarian,46,180,450,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",57,Non-Veg,28,125,386,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",17,Vegan,69,151,366,Avoid for gastric patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",58,Vegan,43,162,506,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",39,Non-Veg,74,178,624,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",33,Vegetarian,24,161,548,non
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",41,Vegan,40,164,412,Avoid for gastric patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",14,Vegetarian,15,122,492,Not suitable for nut allergy patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",20,Vegetarian,52,160,636,Not suitable for lactose intolerant patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",11,Vegan,53,180,598,non
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",58,Vegan,27,163,417,non
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",36,Vegetarian,60,182,589,non
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",58,Vegan,19,130,360,non
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",25,Vegetarian,45,139,359,non
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",16,Vegan,34,154,469,Avoid for gastric patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",39,Vegan,18,145,498,non
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",27,Non-Veg,46,161,503,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",14,Non-Veg,63,126,448,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",32,Vegan,70,128,683,non
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",33,Vegetarian,59,120,535,non
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",43,Vegan,65,151,691,Avoid for gastric patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",55,Vegetarian,43,120,602,Not suitable for lactose intolerant patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",54,Non-Veg,39,165,654,Avoid for high cholesterol patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",57,Non-Veg,61,144,601,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",40,Vegetarian,56,173,676,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",13,Vegetarian,40,183,647,Not suitable for lactose intolerant patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",24,Vegetarian,36,144,466,non
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",42,Vegan,51,172,518,Avoid for gastric patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",16,Non-Veg,67,182,483,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",19,Vegetarian,62,139,416,Not suitable for lactose intolerant patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",23,Vegetarian,72,148,475,non
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",9,Vegan,71,167,498,Avoid for gastric patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",24,Non-Veg,64,129,358,Avoid for high cholesterol patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",38,Non-Veg,43,168,687,Avoid for high cholesterol patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",55,Vegetarian,30,144,396,Not suitable for nut allergy patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",31,Non-Veg,45,155,692,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",41,Vegetarian,54,162,665,Not suitable for lactose intolerant patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",48,Vegetarian,42,144,490,Not suitable for nut allergy patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",25,Non-Veg,36,143,649,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",57,Non-Veg,61,168,470,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",30,Vegan,54,184,488,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",24,Non-Veg,34,126,511,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",8,Non-Veg,67,127,378,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",52,Vegetarian,67,167,462,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",5,Vegan,64,141,380,non
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",13,Vegetarian,69,135,355,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",58,Vegetarian,71,126,538,Not suitable for lactose intolerant patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",26,Non-Veg,32,151,644,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",36,Vegan,15,133,599,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",7,Vegetarian,56,144,405,Not suitable for lactose intolerant patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",39,Vegetarian,37,155,499,Not suitable for lactose intolerant patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",14,Non-Veg,57,169,637,Avoid for high cholesterol patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",6,Non-Veg,31,147,439,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",13,Vegan,50,142,663,non
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",38,Vegan,53,167,372,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",40,Non-Veg,34,181,562,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",9,Vegan,65,165,635,Avoid for gastric patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",23,Vegan,20,132,408,Avoid for gastric patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",38,Non-Veg,56,120,619,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",29,Vegan,67,159,551,non
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",25,Vegan,64,182,514,non
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",21,Vegan,57,185,691,non
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",35,Vegan,47,169,576,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",13,Non-Veg,20,134,591,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",19,Vegetarian,54,159,518,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",36,Vegetarian,46,179,665,non
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",50,Vegetarian,36,155,388,non
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",46,Vegan,56,182,642,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",50,Non-Veg,20,156,569,Avoid for high cholesterol patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",59,Non-Veg,39,139,486,Avoid for high cholesterol patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",29,Non-Veg,16,148,445,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",10,Vegan,73,146,627,non
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",51,Non-Veg,58,136,615,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",9,Non-Veg,46,181,434,Avoid for high cholesterol patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",60,Vegan,24,181,553,Avoid for gastric patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",26,Vegetarian,24,140,473,Not suitable for lactose intolerant patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",44,Non-Veg,19,173,389,Avoid for high cholesterol patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",30,Non-Veg,37,151,690,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",44,Vegetarian,45,133,489,Not suitable for lactose intolerant patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",22,Vegetarian,17,145,549,non
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",37,Vegetarian,34,152,418,non
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",33,Non-Veg,60,148,408,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",28,Vegetarian,59,123,695,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",39,Non-Veg,60,136,558,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",50,Non-Veg,33,142,399,Avoid for high cholesterol patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",30,Vegan,28,139,553,Avoid for gastric patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",31,Non-Veg,54,159,407,Avoid for high cholesterol patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",54,Vegan,56,164,697,Avoid for gastric patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",27,Non-Veg,52,134,491,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",42,Non-Veg,54,171,412,Avoid for high cholesterol patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",47,Vegan,38,181,495,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",10,Non-Veg,64,128,475,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",45,Vegetarian,34,124,671,non
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",13,Non-Veg,24,176,411,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",39,Vegan,31,151,652,Avoid for gastric patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",54,Non-Veg,67,134,362,Avoid for high cholesterol patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",19,Non-Veg,48,170,637,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",14,Vegan,63,127,490,Avoid for gastric patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",15,Vegan,33,125,680,non
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",24,Vegan,32,127,507,non
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",45,Non-Veg,23,126,447,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",13,Vegetarian,65,122,362,Not suitable for lactose intolerant patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",10,Non-Veg,60,174,697,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",57,Non-Veg,28,124,614,Avoid for high cholesterol patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",42,Non-Veg,58,153,640,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",27,Vegan,34,146,670,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",55,Non-Veg,69,176,627,Avoid for high cholesterol patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",40,Non-Veg,55,143,447,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",33,Vegan,29,179,689,non
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",14,Vegetarian,17,184,416,non
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",56,Non-Veg,57,123,367,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",40,Vegan,57,126,643,Avoid for gastric patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",11,Vegan,19,157,481,Avoid for gastric patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",6,Non-Veg,43,155,641,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",25,Vegan,53,150,439,non
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",47,Vegan,30,135,675,non
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",38,Vegetarian,60,136,495,non
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",8,Vegan,66,166,643,non
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",33,Vegetarian,28,157,390,non
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",24,Vegan,69,170,498,Avoid for gastric patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",55,Vegetarian,70,133,460,Not suitable for nut allergy patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",58,Vegetarian,43,181,686,Not suitable for lactose intolerant patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",7,Non-Veg,53,151,694,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",6,Vegan,55,167,363,non
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",12,Vegan,70,149,476,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",46,Non-Veg,32,168,586,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",9,Vegetarian,46,143,610,Not suitable for lactose intolerant patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",11,Vegetarian,20,120,636,Not suitable for lactose intolerant patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",46,Non-Veg,43,142,486,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",16,Vegan,23,149,572,Avoid for gastric patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",21,Vegan,40,146,365,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",29,Vegetarian,67,120,378,Not suitable for lactose intolerant patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",55,Non-Veg,41,174,383,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",29,Vegetarian,67,131,504,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",9,Vegan,62,126,502,non
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",27,Vegan,45,121,384,non
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",55,Non-Veg,60,162,433,Avoid for high cholesterol patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",40,Non-Veg,72,122,537,Avoid for high cholesterol patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",34,Vegetarian,44,137,446,Not suitable for nut allergy patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",42,Non-Veg,68,122,455,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",38,Vegetarian,53,128,474,Not suitable for lactose intolerant patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",42,Vegetarian,17,137,667,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",11,Vegan,66,155,406,non
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",16,Vegan,48,142,674,non
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",55,Non-Veg,44,133,379,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",6,Vegetarian,67,156,491,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",58,Vegan,43,130,632,non
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",16,Vegetarian,25,182,675,non
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",38,Vegan,31,127,466,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",11,Non-Veg,64,169,535,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",50,Vegetarian,63,127,587,Not suitable for lactose intolerant patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",43,Vegetarian,25,120,643,Not suitable for nut allergy patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",40,Vegan,15,158,533,non
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",51,Vegan,56,136,565,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",37,Non-Veg,62,120,427,Avoid for high cholesterol patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",28,Non-Veg,36,150,368,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",33,Vegetarian,74,173,409,non
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",45,Non-Veg,21,122,688,Avoid for high cholesterol patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",49,Vegan,17,177,450,non
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",22,Vegan,45,150,369,Avoid for gastric patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",60,Vegetarian,20,178,449,non
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",49,Vegetarian,38,168,384,Not suitable for nut allergy patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",28,Non-Veg,53,167,403,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",20,Vegetarian,23,153,379,non
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",27,Non-Veg,71,151,386,Avoid for high cholesterol patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",24,Vegan,22,181,570,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",42,Vegetarian,56,173,386,Not suitable for lactose intolerant patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",53,Non-Veg,21,148,519,Avoid for high cholesterol patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",40,Vegetarian,42,181,415,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",16,Non-Veg,44,137,456,Avoid for high cholesterol patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",41,Vegetarian,52,143,351,non
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",31,Non-Veg,33,131,444,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",60,Vegan,33,133,443,non
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",37,Vegan,29,180,569,non
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",39,Vegan,52,161,510,non
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",28,Non-Veg,61,136,591,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",40,Vegetarian,43,180,420,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",23,Vegan,39,172,530,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",22,Vegetarian,65,127,422,Not suitable for lactose intolerant patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",6,Vegetarian,56,157,396,Not suitable for lactose intolerant patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",25,Non-Veg,73,152,576,Avoid for high cholesterol patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",50,Vegan,71,125,386,Avoid for gastric patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",6,Vegetarian,27,136,576,non
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",50,Vegan,60,124,506,Avoid for gastric patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",58,Non-Veg,73,167,472,Avoid for high cholesterol patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",30,Vegan,58,120,582,non
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",34,Vegan,19,149,696,Avoid for gastric patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",25,Vegetarian,49,140,668,Not suitable for lactose intolerant patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",15,Vegan,41,121,520,non
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",10,Vegan,64,170,638,non
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",17,Vegetarian,39,127,426,Not suitable for nut allergy patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",14,Vegetarian,54,179,664,Not suitable for nut allergy patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",40,Non-Veg,57,182,602,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",53,Vegetarian,64,160,685,Not suitable for lactose intolerant patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",19,Non-Veg,29,120,634,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",46,Vegetarian,68,155,492,Not suitable for lactose intolerant patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",17,Vegetarian,73,124,470,non
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",28,Non-Veg,66,152,614,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",36,Vegetarian,65,180,509,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",33,Vegetarian,40,142,697,non
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",7,Vegan,67,133,395,Avoid for gastric patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",18,Vegetarian,59,148,359,Not suitable for nut allergy patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",42,Vegetarian,33,123,351,Not suitable for lactose intolerant patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",23,Vegan,33,124,457,Avoid for gastric patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",52,Vegetarian,45,176,530,Not suitable for lactose intolerant patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",31,Vegan,33,157,352,Avoid for gastric patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",59,Vegetarian,53,127,480,Not suitable for nut allergy patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",22,Non-Veg,22,154,482,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",8,Vegan,46,169,463,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",33,Non-Veg,37,178,611,Avoid for high cholesterol patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",46,Vegetarian,65,135,631,Not suitable for nut allergy patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",60,Vegetarian,39,140,491,non
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",28,Vegetarian,75,147,672,Not suitable for lactose intolerant patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",50,Non-Veg,63,161,581,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",10,Vegetarian,43,144,605,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",54,Vegan,69,127,373,non
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",60,Vegetarian,66,127,566,Not suitable for nut allergy patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",20,Non-Veg,44,155,589,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",59,Vegetarian,72,181,692,non
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",8,Vegan,71,157,687,Avoid for gastric patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",29,Non-Veg,46,182,391,Avoid for high cholesterol patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",34,Vegan,30,185,365,non
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",56,Vegetarian,42,130,617,Not suitable for nut allergy patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",24,Non-Veg,66,181,504,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",54,Vegetarian,31,126,401,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",33,Vegetarian,61,149,586,non
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",31,Vegan,66,161,443,non
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",28,Non-Veg,71,157,546,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",16,Vegan,20,183,383,non
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",57,Vegetarian,51,122,382,Not suitable for nut allergy patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",48,Non-Veg,25,148,467,Avoid for high cholesterol patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",52,Non-Veg,73,142,582,Avoid for high cholesterol patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",39,Non-Veg,71,182,579,Avoid for high cholesterol patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",28,Non-Veg,51,165,457,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",14,Vegetarian,67,160,585,Not suitable for lactose intolerant patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",19,Vegan,51,121,429,non
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",53,Vegan,57,140,431,Avoid for gastric patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",48,Vegetarian,25,154,465,Not suitable for lactose intolerant patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",54,Vegetarian,62,141,458,Not suitable for lactose intolerant patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",50,Non-Veg,46,175,573,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",8,Non-Veg,16,168,608,Avoid for high cholesterol patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",9,Vegetarian,60,150,475,non
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",46,Vegan,36,146,493,Avoid for gastric patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",25,Vegan,15,170,475,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",14,Non-Veg,35,143,452,Avoid for high cholesterol patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",52,Vegetarian,27,178,564,Not suitable for nut allergy patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",32,Vegetarian,75,169,573,Not suitable for nut allergy patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",43,Vegan,15,167,490,Avoid for gastric patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",23,Vegan,48,120,393,Avoid for gastric patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",16,Non-Veg,53,142,364,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",51,Vegan,20,162,575,Avoid for gastric patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",10,Vegetarian,43,165,558,non
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",26,Vegetarian,68,178,540,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",6,Non-Veg,54,177,616,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",31,Non-Veg,20,164,412,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",56,Vegan,31,132,543,Avoid for gastric patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",53,Vegetarian,35,120,368,Not suitable for lactose intolerant patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",44,Vegetarian,74,171,675,Not suitable for lactose intolerant patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",44,Vegan,68,182,393,Avoid for gastric patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",23,Non-Veg,18,165,493,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",26,Vegan,68,139,402,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",57,Non-Veg,74,174,541,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",12,Vegan,62,183,631,non
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",56,Non-Veg,49,178,463,Avoid for high cholesterol patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",55,Non-Veg,34,143,594,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",53,Vegan,55,178,424,non
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",32,Non-Veg,18,142,589,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",27,Vegetarian,20,144,532,non
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",49,Vegetarian,68,185,515,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",43,Vegetarian,34,153,668,Not suitable for lactose intolerant patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",21,Vegetarian,22,122,686,Not suitable for lactose intolerant patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",50,Vegan,56,134,587,Avoid for gastric patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",39,Vegan,47,184,641,non
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",43,Non-Veg,69,129,593,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",60,Vegan,58,160,652,Avoid for gastric patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",10,Vegetarian,20,173,587,Not suitable for nut allergy patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",36,Non-Veg,29,172,652,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",49,Non-Veg,60,165,478,Avoid for high cholesterol patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",13,Non-Veg,27,130,537,Avoid for high cholesterol patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",15,Non-Veg,57,175,674,Avoid for high cholesterol patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",13,Non-Veg,70,185,600,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",42,Vegan,23,144,497,non
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",29,Vegetarian,71,145,562,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",27,Non-Veg,62,160,560,Avoid for high cholesterol patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",38,Non-Veg,52,174,486,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",6,Vegan,38,181,370,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",21,Non-Veg,68,127,499,Avoid for high cholesterol patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",42,Non-Veg,39,171,429,Avoid for high cholesterol patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",13,Non-Veg,39,149,395,Avoid for high cholesterol patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",17,Vegan,51,181,352,Avoid for gastric patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",24,Vegetarian,32,176,527,non
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",22,Vegetarian,30,148,559,Not suitable for lactose intolerant patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",45,Vegan,46,167,383,Avoid for gastric patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",10,Non-Veg,68,161,620,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",51,Vegan,32,126,602,non
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",50,Vegetarian,23,179,650,Not suitable for lactose intolerant patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",21,Non-Veg,34,163,542,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",33,Vegan,54,165,472,non
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",57,Vegetarian,49,130,685,Not suitable for nut allergy patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",52,Vegan,47,134,639,non
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",23,Vegetarian,32,129,460,Not suitable for lactose intolerant patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",23,Non-Veg,54,127,513,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",50,Vegetarian,41,148,488,Not suitable for lactose intolerant patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",57,Non-Veg,19,137,530,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",19,Vegan,30,165,532,Avoid for gastric patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",28,Vegan,40,121,396,Avoid for gastric patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",8,Vegetarian,49,176,395,non
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",12,Non-Veg,60,175,581,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",60,Vegetarian,35,120,697,Not suitable for lactose intolerant patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",18,Vegan,23,127,579,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",22,Non-Veg,46,144,550,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",44,Vegan,65,179,686,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",32,Vegetarian,72,138,694,Not suitable for lactose intolerant patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",28,Non-Veg,58,180,512,Avoid for high cholesterol patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",34,Non-Veg,69,170,573,Avoid for high cholesterol patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",38,Vegetarian,70,162,350,Not suitable for nut allergy patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",37,Non-Veg,36,126,529,Avoid for high cholesterol patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",8,Non-Veg,48,130,392,Avoid for high cholesterol patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",54,Non-Veg,21,183,373,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",23,Vegan,41,151,475,non
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",52,Vegetarian,67,121,588,Not suitable for lactose intolerant patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",28,Vegan,44,164,683,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",43,Non-Veg,46,161,525,Avoid for high cholesterol patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",41,Vegetarian,68,148,527,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",12,Vegetarian,67,127,589,Not suitable for lactose intolerant patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",32,Vegan,17,184,518,Avoid for gastric patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",42,Vegetarian,51,181,412,Not suitable for nut allergy patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",35,Non-Veg,72,176,447,Avoid for high cholesterol patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",22,Vegan,30,178,531,Avoid for gastric patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",48,Vegetarian,49,163,623,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",31,Non-Veg,72,177,399,Avoid for high cholesterol patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",24,Vegan,41,130,373,non
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",8,Vegetarian,30,168,494,Not suitable for nut allergy patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",32,Non-Veg,74,172,631,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",13,Vegan,60,131,556,Avoid for gastric patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",10,Vegetarian,49,151,648,Not suitable for nut allergy patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",13,Vegetarian,23,144,536,non
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",6,Vegetarian,34,157,665,non
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",26,Vegan,28,157,502,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",29,Non-Veg,31,135,411,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",18,Vegan,63,155,617,Avoid for gastric patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",46,Vegan,65,141,537,Avoid for gastric patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",26,Non-Veg,17,147,520,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",27,Non-Veg,63,161,458,Avoid for high cholesterol patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",48,Vegetarian,67,156,561,non
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",6,Vegetarian,38,146,394,Not suitable for lactose intolerant patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",11,Non-Veg,37,169,627,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",36,Non-Veg,66,160,538,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",15,Vegan,52,138,528,non
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",55,Vegan,63,123,598,non
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",55,Non-Veg,57,147,573,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",25,Vegan,66,144,481,non
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",6,Vegan,15,149,520,non
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",26,Non-Veg,23,144,694,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",25,Vegan,57,168,350,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",38,Non-Veg,19,169,350,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",29,Vegetarian,38,132,501,Not suitable for lactose intolerant patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",42,Vegan,32,174,360,non
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",59,Non-Veg,16,155,436,Avoid for high cholesterol patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",11,Non-Veg,40,162,454,Avoid for high cholesterol patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",40,Non-Veg,38,132,626,Avoid for high cholesterol patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",39,Vegan,74,143,386,non
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",50,Vegetarian,21,160,496,non
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",18,Vegan,74,175,383,non
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",47,Vegan,44,161,638,Avoid for gastric patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",42,Vegetarian,17,174,661,Not suitable for lactose intolerant patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",45,Vegetarian,74,123,501,Not suitable for lactose intolerant patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",46,Vegan,37,185,361,non
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",50,Vegetarian,47,171,373,non
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",60,Vegan,44,183,371,Avoid for gastric patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",43,Vegetarian,50,120,671,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",57,Vegetarian,33,145,370,non
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",58,Vegan,46,163,384,non
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",7,Vegetarian,71,137,422,Not suitable for nut allergy patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",12,Non-Veg,62,125,693,Avoid for high cholesterol patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",9,Vegan,22,148,446,Avoid for gastric patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",60,Non-Veg,72,135,611,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",49,Vegetarian,62,183,392,Not suitable for lactose intolerant patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",5,Vegetarian,52,149,479,non
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",30,Vegan,38,147,652,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",25,Vegetarian,17,120,396,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",39,Vegan,15,169,465,non
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",22,Non-Veg,54,163,389,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",47,Vegan,34,151,453,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",23,Non-Veg,60,179,466,Avoid for high cholesterol patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",17,Non-Veg,67,148,402,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",57,Vegetarian,30,155,526,non
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",15,Vegan,43,173,674,non
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",48,Non-Veg,25,121,636,Avoid for high cholesterol patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",25,Non-Veg,63,152,658,Avoid for high cholesterol patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",46,Vegetarian,26,156,501,Not suitable for lactose intolerant patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",58,Vegetarian,43,155,466,Not suitable for nut allergy patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",33,Vegetarian,21,160,520,Not suitable for nut allergy patients
+Dinner,Egg Ragi Chapati,"Egg, Finger Millet Flour, Fenugreek Seeds",54,Non-Veg,20,125,693,Avoid for high cholesterol patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",9,Vegan,46,142,396,non
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",32,Vegan,44,172,586,Avoid for gastric patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",34,Non-Veg,45,139,441,Avoid for high cholesterol patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",48,Vegetarian,67,165,374,Not suitable for nut allergy patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",24,Non-Veg,33,180,488,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",13,Vegetarian,29,140,660,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",37,Non-Veg,23,128,612,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",46,Vegan,21,174,404,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",58,Non-Veg,21,173,457,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",51,Vegan,53,147,625,non
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",41,Vegan,39,137,601,non
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",46,Vegan,36,125,419,non
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",59,Vegan,74,165,674,Avoid for gastric patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",17,Non-Veg,33,165,397,Avoid for high cholesterol patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",30,Non-Veg,24,153,376,Avoid for high cholesterol patients
+Dinner,Navara Rice Veg Pulao,"Navara Rice, Carrot, Green Beans, Cashews",21,Vegetarian,60,151,536,Not suitable for nut allergy patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",13,Non-Veg,69,163,363,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",42,Vegetarian,16,144,540,non
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",8,Vegetarian,57,173,603,non
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",42,Vegan,39,156,620,non
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",49,Vegetarian,57,147,584,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",20,Non-Veg,63,148,495,Avoid for high cholesterol patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",43,Non-Veg,25,140,444,Avoid for high cholesterol patients
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",10,Non-Veg,16,140,674,Avoid for high cholesterol patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",41,Vegan,67,124,661,Avoid for gastric patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",38,Non-Veg,30,133,351,Avoid for high cholesterol patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",19,Non-Veg,24,142,379,Avoid for high cholesterol patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",40,Vegan,51,172,490,Avoid for gastric patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",7,Vegan,46,159,395,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",29,Vegetarian,54,160,637,Not suitable for lactose intolerant patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",40,Vegan,53,167,406,non
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",60,Vegetarian,72,165,458,Not suitable for lactose intolerant patients
+Dinner,Chicken Curry with Foxtail Millet Roti,"Chicken, Foxtail Millet Flour, Onion, Tomato",5,Non-Veg,46,142,594,Avoid for high cholesterol patients
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",21,Non-Veg,40,141,611,Avoid for high cholesterol patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",40,Vegan,73,159,664,non
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",49,Non-Veg,43,155,594,Avoid for high cholesterol patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",25,Vegetarian,52,160,455,non
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",52,Non-Veg,40,183,419,Avoid for high cholesterol patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",59,Non-Veg,44,124,376,Avoid for high cholesterol patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",26,Vegan,41,177,486,Avoid for gastric patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",60,Non-Veg,44,121,581,Avoid for high cholesterol patients
+Dinner,Red Rice Rasam,"Red Rice, Tamarind, Tomato, Fenugreek Seeds",56,Vegetarian,45,140,622,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",35,Vegetarian,66,139,570,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",45,Vegetarian,75,142,372,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",28,Non-Veg,57,150,537,Avoid for high cholesterol patients
+Dinner,Mapillai Samba Rice with Avocado Salad,"Mapillai Samba Rice, Avocado, Cucumber, Sunflower Seeds",16,Vegan,40,152,648,non
+Dinner,Chicken Stew with Red Rice,"Chicken, Red Rice, Coconut, Cumin",28,Non-Veg,56,151,454,Avoid for high cholesterol patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",42,Vegan,39,127,417,non
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",30,Vegetarian,22,175,476,Not suitable for lactose intolerant patients
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",11,Vegan,59,137,439,Avoid for gastric patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",25,Vegan,38,130,604,non
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",30,Vegetarian,75,164,455,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",59,Vegan,59,152,670,non
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",36,Vegan,59,181,640,non
+Dinner,Little Millet Veg Stew,"Little Millet, Pumpkin, Drumstick, Coconut",24,Vegan,47,122,460,Avoid for gastric patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",50,Vegan,63,139,391,non
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",46,Vegetarian,40,129,689,Not suitable for lactose intolerant patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",42,Vegan,69,163,577,Avoid for gastric patients
+Dinner,Egg Curry with Navara Rice,"Egg, Navara Rice, Fenugreek Seeds",44,Non-Veg,73,147,638,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",59,Vegetarian,25,173,681,Not suitable for lactose intolerant patients
+Dinner,Black Kavuni Rice with Jackfruit Curry,"Black Kavuni Rice, Jackfruit, Fenugreek Seeds",52,Vegan,44,122,495,Avoid for gastric patients
+Dinner,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Cumin",16,Vegetarian,26,177,498,Not suitable for lactose intolerant patients
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",11,Vegan,51,169,483,non
+Dinner,Foxtail Millet Lemon Rice,"Foxtail Millet, Lemon Juice, Curry Seeds",55,Vegan,31,155,405,non
+Dinner,Fish Fry with Brown Rice,"Fish, Brown Rice, Coconut",10,Non-Veg,22,179,442,Avoid for high cholesterol patients
+Dinner,Brown Rice Veg Kurma,"Brown Rice, Cauliflower, Potato, Coconut",59,Vegetarian,30,121,602,Not suitable for lactose intolerant patients
+Dinner,Seeraga Samba Vegetable Upma,"Seeraga Samba Rice, Beans, Carrot, Cumin",58,Vegan,25,152,564,non
+Dinner,Foxtail Millet Vegetable Upma,"Foxtail Millet, Carrot, Beans, Green Peas",43,Vegetarian,70,126,666,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",22,Vegan,69,137,651,non
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",60,Vegetarian,67,126,434,May not be suitable for kids under 10
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",38,Vegan,38,184,414,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",28,Vegan,49,136,496,non
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",28,Vegetarian,25,143,637,non
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",6,Vegan,68,161,691,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",44,Vegan,15,170,650,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",55,Vegetarian,47,133,551,Avoid for gastric patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",31,Non-Veg,67,122,581,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",8,Vegan,18,159,660,non
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",21,Vegetarian,72,145,774,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",6,Vegetarian,56,135,632,Avoid for gastric patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",59,Vegetarian,54,146,654,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",59,Vegetarian,56,133,687,Not suitable for nut allergy patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",33,Non-Veg,35,151,629,Avoid for high cholesterol patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",7,Non-Veg,48,182,435,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice,gee",25,Non-Veg,25,176,464,Avoid for high cholesterol patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",32,Vegetarian,47,152,665,Avoid for gastric patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",15,Vegetarian,70,182,491,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",36,Vegan,69,183,774,non
+Lunch,Keerai Kuzhambu with Red Rice & Peanut Sundal,"Spinach, tamarind, toor dal, garlic, mustard seeds, curry leaves, red rice, peanuts, coconut, green chili, salt, turmeric",24,veg,55,160,569,Tamarind may trigger acidity; peanuts may cause allergic reactions in some individuals
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",49,Vegetarian,31,139,728,non
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",8,Vegetarian,41,124,592,May not be suitable for kids under 10
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",59,Non-Veg,58,126,459,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",12,Vegan,35,165,684,May not be suitable for kids under 10
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",26,Non-Veg,54,120,473,Avoid for high cholesterol patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",9,Vegetarian,34,162,730,non
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",58,Non-Veg,40,183,496,Avoid for high cholesterol patients
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",44,Non-Veg,24,137,490,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",52,Vegan,38,173,463,non
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",8,Non-Veg,75,168,694,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",14,Non-Veg,18,165,787,Avoid for high cholesterol patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",47,Vegetarian,21,146,582,Avoid for gastric patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",47,Vegetarian,71,169,463,May not be suitable for kids under 10
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",40,Non-Veg,71,174,760,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",41,Vegan,16,133,639,non
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",54,Vegetarian,69,148,671,May not be suitable for kids under 10
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",46,Non-Veg,55,182,669,Avoid for high cholesterol patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",7,Vegetarian,58,180,622,Avoid for gastric patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",33,Vegan,56,178,552,Not suitable for nut allergy patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",51,Vegetarian,68,124,769,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",48,Vegetarian,27,140,684,Avoid for gastric patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",47,Non-Veg,31,141,779,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",55,Vegetarian,50,126,768,Not suitable for nut allergy patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",25,Vegan,62,181,697,non
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",60,Non-Veg,65,173,697,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",57,Non-Veg,56,167,763,Avoid for high cholesterol patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",7,Non-Veg,41,133,544,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",5,Vegan,58,122,491,May not be suitable for kids under 10
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",21,Vegetarian,23,127,502,May not be suitable for kids under 10
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",20,Vegetarian,75,127,574,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",31,Vegetarian,52,134,566,Not suitable for nut allergy patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",34,Vegan,73,181,519,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",12,Non-Veg,19,162,414,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",36,Non-Veg,37,176,453,Avoid for high cholesterol patients
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",45,Non-Veg,27,146,786,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",40,Vegan,66,176,757,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",16,Vegan,63,158,700,non
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",37,Non-Veg,58,166,670,Avoid for high cholesterol patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",20,Vegetarian,31,149,563,May not be suitable for kids under 10
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",11,Vegetarian,32,138,657,Avoid for gastric patients
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",17,Non-Veg,65,166,412,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",18,Vegan,60,122,459,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",39,Vegetarian,57,156,633,Not suitable for nut allergy patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",6,Non-Veg,23,183,717,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",48,Vegetarian,65,175,795,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",59,Vegetarian,32,174,726,Not suitable for nut allergy patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",59,Vegetarian,26,181,751,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",5,Non-Veg,40,166,557,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",32,Vegetarian,16,154,799,Not suitable for nut allergy patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",31,Vegetarian,43,152,644,May not be suitable for kids under 10
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",18,Vegan,55,154,800,non
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",19,Vegetarian,60,128,692,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",13,Vegetarian,64,166,764,Not suitable for nut allergy patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",54,Vegan,15,127,546,Not suitable for nut allergy patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",10,Vegetarian,71,160,529,Avoid for gastric patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",15,Vegan,33,157,712,Not suitable for nut allergy patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",16,Non-Veg,57,167,547,Avoid for high cholesterol patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",45,Vegetarian,62,135,786,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",16,Vegan,57,163,443,non
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",49,Non-Veg,65,184,555,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",49,Vegetarian,53,159,601,non
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",28,Vegan,57,145,548,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",51,Non-Veg,67,152,431,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",10,Vegetarian,60,167,413,Not suitable for nut allergy patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",51,Vegan,19,160,567,non
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",39,Non-Veg,72,137,566,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",29,Vegan,27,160,411,non
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",7,Vegetarian,41,172,649,May not be suitable for kids under 10
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",21,Non-Veg,47,172,674,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",24,Vegan,27,166,744,non
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",13,Vegetarian,67,163,462,non
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",55,Vegetarian,35,159,412,May not be suitable for kids under 10
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",35,Non-Veg,27,182,469,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",19,Vegetarian,49,169,715,non
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",45,Non-Veg,60,173,470,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",45,Vegetarian,74,162,518,Not suitable for nut allergy patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",7,Vegan,55,166,500,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",46,Non-Veg,73,156,560,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",58,Vegan,58,178,493,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",50,Non-Veg,56,141,530,Avoid for high cholesterol patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",28,Vegetarian,29,181,572,Avoid for gastric patients
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",43,Non-Veg,42,132,720,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",30,Vegan,52,146,445,May not be suitable for kids under 10
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",51,Non-Veg,35,168,732,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",31,Non-Veg,53,156,749,Avoid for high cholesterol patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",14,Vegan,37,151,467,Not suitable for nut allergy patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",26,Vegan,32,122,749,non
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",8,Non-Veg,17,152,757,Avoid for high cholesterol patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",30,Vegetarian,58,142,403,Avoid for gastric patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",32,Vegetarian,61,146,487,Not suitable for nut allergy patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",50,Vegetarian,67,153,665,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",49,Non-Veg,44,120,719,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",56,Non-Veg,60,147,521,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",12,Vegetarian,53,172,641,non
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",37,Vegetarian,35,147,612,non
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",32,Vegan,60,129,511,Not suitable for nut allergy patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",47,Vegetarian,29,134,516,Not suitable for nut allergy patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",49,Non-Veg,59,143,693,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",34,Vegan,47,132,495,non
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",23,Vegan,65,136,452,May not be suitable for kids under 10
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",49,Vegan,42,129,458,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",19,Vegetarian,18,128,743,Not suitable for nut allergy patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",11,Vegan,68,184,744,Not suitable for nut allergy patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",24,Vegetarian,39,165,513,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",57,Vegetarian,59,125,490,Avoid for gastric patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",11,Vegetarian,17,139,491,May not be suitable for kids under 10
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",28,Non-Veg,69,155,494,Avoid for high cholesterol patients
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",7,Non-Veg,26,161,708,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",6,Vegan,60,148,484,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",27,Vegan,44,136,543,non
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",53,Non-Veg,55,132,454,Avoid for high cholesterol patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",44,Non-Veg,39,139,522,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",21,Vegan,30,149,600,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",7,Vegan,42,163,520,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",40,Non-Veg,45,174,735,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",60,Vegetarian,54,150,686,Not suitable for nut allergy patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",32,Vegan,45,157,677,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",55,Vegan,38,126,653,non
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",35,Non-Veg,70,139,642,Avoid for high cholesterol patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",60,Vegetarian,71,160,713,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",17,Vegan,47,173,557,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",20,Non-Veg,55,168,696,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",25,Non-Veg,33,181,538,Avoid for high cholesterol patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",21,Non-Veg,64,157,695,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",26,Vegan,30,142,721,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",56,Vegan,72,162,677,non
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",27,Vegetarian,18,133,683,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",35,Non-Veg,70,160,658,Avoid for high cholesterol patients
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",58,Non-Veg,73,171,631,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",17,Non-Veg,65,129,663,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",54,Vegan,22,163,630,May not be suitable for kids under 10
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",48,Vegetarian,46,125,692,Avoid for gastric patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",28,Vegetarian,44,141,755,Not suitable for nut allergy patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",40,Vegan,45,154,542,non
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",7,Vegetarian,39,164,485,May not be suitable for kids under 10
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",59,Vegan,66,143,433,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",12,Vegetarian,24,153,586,Not suitable for nut allergy patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",29,Vegan,37,173,566,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",60,Vegetarian,34,166,610,Not suitable for nut allergy patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",11,Vegetarian,41,122,529,Not suitable for nut allergy patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",19,Vegan,39,157,688,Not suitable for nut allergy patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",20,Vegetarian,44,180,544,May not be suitable for kids under 10
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",50,Non-Veg,36,183,475,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",53,Non-Veg,37,160,693,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",49,Non-Veg,51,139,562,Avoid for high cholesterol patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",53,Non-Veg,53,168,432,Avoid for high cholesterol patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",29,Vegetarian,62,163,694,May not be suitable for kids under 10
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",22,Vegetarian,75,176,760,May not be suitable for kids under 10
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",13,Non-Veg,21,170,779,Avoid for high cholesterol patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",37,Vegan,42,167,681,Not suitable for nut allergy patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",15,Non-Veg,27,132,663,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",34,Vegan,29,154,456,non
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",44,Non-Veg,32,145,451,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",24,Vegan,61,125,720,May not be suitable for kids under 10
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",40,Vegetarian,64,164,446,May not be suitable for kids under 10
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",18,Vegan,18,173,586,non
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",32,Vegetarian,49,153,511,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",16,Non-Veg,43,142,441,Avoid for high cholesterol patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",5,Vegetarian,31,132,628,May not be suitable for kids under 10
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",59,Vegan,46,177,683,non
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",23,Vegetarian,71,152,559,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",60,Vegetarian,57,140,575,Avoid for gastric patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",37,Vegan,75,120,609,May not be suitable for kids under 10
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",39,Vegan,71,150,727,May not be suitable for kids under 10
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",38,Non-Veg,31,124,456,Avoid for high cholesterol patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",42,Vegetarian,17,181,685,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",41,Non-Veg,18,142,759,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",28,Vegan,39,126,590,non
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",8,Vegan,28,165,518,Not suitable for nut allergy patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",25,Vegetarian,46,131,454,Avoid for gastric patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",32,Non-Veg,68,133,724,Avoid for high cholesterol patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",16,Non-Veg,67,155,444,Avoid for high cholesterol patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",6,Vegetarian,26,155,438,non
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",18,Vegan,57,157,413,non
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",34,Vegetarian,71,167,560,non
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",15,Non-Veg,20,172,583,Avoid for high cholesterol patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",33,Non-Veg,57,152,656,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",47,Vegan,29,185,434,non
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",37,Non-Veg,39,127,705,Avoid for high cholesterol patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",28,Non-Veg,45,127,541,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",12,Vegan,19,145,672,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",17,Vegan,57,132,694,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",56,Vegan,22,146,612,non
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",16,Vegan,72,125,624,non
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",37,Vegan,54,142,421,May not be suitable for kids under 10
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",47,Vegan,58,134,661,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",58,Vegetarian,16,179,730,Not suitable for nut allergy patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",53,Vegan,27,179,667,Not suitable for nut allergy patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",5,Vegan,25,131,551,Not suitable for nut allergy patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",33,Vegan,33,145,671,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",6,Vegetarian,34,168,547,Avoid for gastric patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",60,Vegetarian,39,124,784,Not suitable for nut allergy patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",51,Vegan,20,143,567,non
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",12,Non-Veg,55,154,669,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",11,Vegan,43,165,766,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",16,Vegetarian,38,124,430,Avoid for gastric patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",20,Vegetarian,36,164,517,non
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",46,Non-Veg,43,155,737,Avoid for high cholesterol patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",58,Vegetarian,19,153,566,May not be suitable for kids under 10
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",23,Non-Veg,30,182,517,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",21,Non-Veg,51,128,636,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",60,Vegan,59,157,668,non
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",14,Vegetarian,46,149,697,non
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",35,Vegetarian,46,148,428,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",36,Non-Veg,55,130,624,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",6,Vegan,68,150,589,non
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",49,Vegan,41,156,786,Not suitable for nut allergy patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",25,Vegetarian,21,145,646,Avoid for gastric patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",37,Vegan,68,128,470,non
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",54,Non-Veg,64,124,601,Avoid for high cholesterol patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",59,Non-Veg,73,134,501,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",21,Vegetarian,26,126,487,Not suitable for nut allergy patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",53,Vegetarian,26,141,426,Not suitable for nut allergy patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",55,Vegetarian,75,149,440,Not suitable for nut allergy patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",53,Vegan,18,143,771,Not suitable for nut allergy patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",5,Non-Veg,59,128,490,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",10,Non-Veg,61,162,435,Avoid for high cholesterol patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",16,Vegetarian,44,147,578,May not be suitable for kids under 10
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",43,Vegetarian,60,169,786,Not suitable for nut allergy patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",53,Vegetarian,25,128,503,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",55,Non-Veg,47,125,519,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",60,Non-Veg,72,137,783,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",59,Vegan,50,139,573,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",25,Vegetarian,63,135,601,Not suitable for nut allergy patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",20,Vegan,37,166,652,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",19,Non-Veg,50,133,551,Avoid for high cholesterol patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",42,Vegetarian,42,138,604,May not be suitable for kids under 10
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, ghee",8,Non-Veg,74,165,717,Avoid for high cholesterol patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",53,Non-Veg,71,134,683,Avoid for high cholesterol patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",13,Non-Veg,57,160,549,Avoid for high cholesterol patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",9,Vegetarian,20,150,455,Avoid for gastric patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",47,Vegan,70,170,718,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",55,Vegetarian,55,125,668,Not suitable for nut allergy patients
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",22,Non-Veg,63,185,433,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",16,Vegan,47,135,541,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",33,Vegetarian,17,124,760,Not suitable for nut allergy patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",46,Vegetarian,58,131,549,May not be suitable for kids under 10
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",14,Vegetarian,55,133,572,non
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",58,Non-Veg,27,138,757,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",32,Vegan,52,148,756,May not be suitable for kids under 10
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",18,Vegetarian,43,135,492,May not be suitable for kids under 10
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",45,Vegetarian,50,138,511,Avoid for gastric patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",47,Vegetarian,74,165,764,Not suitable for nut allergy patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",13,Vegetarian,26,136,767,non
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",42,Vegetarian,55,149,745,non
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",22,Vegetarian,45,181,433,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",32,Non-Veg,66,183,697,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",21,Vegan,27,176,653,May not be suitable for kids under 10
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",26,Vegan,22,155,549,May not be suitable for kids under 10
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",40,Vegetarian,30,178,451,May not be suitable for kids under 10
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",9,Vegan,21,175,460,Not suitable for nut allergy patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",21,Non-Veg,37,160,666,Avoid for high cholesterol patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",33,Non-Veg,73,161,565,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",13,Vegetarian,42,135,498,Not suitable for nut allergy patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",50,Vegan,44,174,435,Not suitable for nut allergy patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",38,Non-Veg,39,146,752,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",10,Non-Veg,68,124,593,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",30,Vegan,72,175,424,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",54,Vegan,16,179,442,non
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",46,Vegan,38,134,655,May not be suitable for kids under 10
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",15,Vegan,20,169,423,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",38,Vegan,38,131,544,non
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",12,Vegetarian,70,181,634,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",37,Vegetarian,53,146,787,Avoid for gastric patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",51,Vegan,66,133,778,non
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",25,Vegan,65,156,648,May not be suitable for kids under 10
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",8,Vegan,41,173,648,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",46,Non-Veg,17,134,420,Avoid for high cholesterol patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",19,Non-Veg,21,181,585,Avoid for high cholesterol patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",57,Vegetarian,34,179,616,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",15,Vegetarian,45,125,603,Avoid for gastric patients
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",36,Non-Veg,27,163,639,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",46,Non-Veg,16,161,518,Avoid for high cholesterol patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",26,Non-Veg,74,150,661,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",43,Vegan,71,168,706,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",52,Vegetarian,62,148,489,Avoid for gastric patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",18,Vegan,54,127,578,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",19,Vegan,48,162,713,non
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",6,Vegan,61,147,700,Not suitable for nut allergy patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",15,Vegan,61,149,517,Not suitable for nut allergy patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",37,Non-Veg,53,156,584,Avoid for high cholesterol patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",42,Vegetarian,75,179,508,non
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",32,Non-Veg,68,134,485,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",21,Vegan,67,136,675,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",10,Vegetarian,54,124,758,Avoid for gastric patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",19,Non-Veg,72,122,516,Avoid for high cholesterol patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",25,Vegan,51,183,725,Not suitable for nut allergy patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",51,Vegan,51,147,695,May not be suitable for kids under 10
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",7,Vegetarian,33,146,639,non
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",54,Non-Veg,30,181,402,Avoid for high cholesterol patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",45,Non-Veg,58,168,417,Avoid for high cholesterol patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",8,Non-Veg,35,155,481,Avoid for high cholesterol patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",19,Non-Veg,25,181,463,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",24,Vegetarian,27,182,583,non
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",50,Vegetarian,65,160,469,May not be suitable for kids under 10
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",29,Non-Veg,19,126,423,Avoid for high cholesterol patients
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",41,Non-Veg,70,120,687,Avoid for high cholesterol patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",10,Non-Veg,52,159,697,Avoid for high cholesterol patients
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",23,Non-Veg,16,156,504,Avoid for high cholesterol patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",47,Non-Veg,49,171,562,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",16,Vegetarian,16,133,649,Not suitable for nut allergy patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",52,Vegan,50,121,440,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",6,Vegan,43,177,601,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",35,Vegan,49,142,800,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",48,Vegetarian,24,125,699,Avoid for gastric patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",28,Vegetarian,18,133,550,Not suitable for nut allergy patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",16,Vegetarian,64,161,681,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",9,Non-Veg,22,160,458,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",42,Vegan,30,180,529,non
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",55,Vegan,64,181,567,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",16,Vegetarian,33,170,607,Avoid for gastric patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",46,Vegan,35,141,715,Not suitable for nut allergy patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",27,Vegan,69,184,523,non
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",16,Vegan,68,152,601,Not suitable for nut allergy patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",5,Vegetarian,31,185,655,Avoid for gastric patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",39,Vegan,24,150,789,non
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",48,Vegan,45,174,764,May not be suitable for kids under 10
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",8,Non-Veg,16,133,774,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",35,Vegetarian,19,132,604,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",28,Vegetarian,65,175,754,Not suitable for nut allergy patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",10,Non-Veg,31,135,611,Avoid for high cholesterol patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",6,Non-Veg,24,178,425,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",53,Non-Veg,42,168,445,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",14,Vegan,16,121,453,May not be suitable for kids under 10
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",40,Vegan,63,170,599,Not suitable for nut allergy patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",51,Vegan,55,176,664,May not be suitable for kids under 10
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",8,Vegan,47,123,536,non
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",28,Non-Veg,70,137,411,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",8,Vegan,15,133,537,non
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",14,Non-Veg,63,136,560,Avoid for high cholesterol patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",5,Vegetarian,43,165,473,May not be suitable for kids under 10
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",25,Vegetarian,63,144,599,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",60,Non-Veg,72,174,783,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",37,Vegan,56,161,571,May not be suitable for kids under 10
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",28,Non-Veg,53,128,439,Avoid for high cholesterol patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",33,Vegetarian,73,173,571,May not be suitable for kids under 10
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",39,Non-Veg,15,126,597,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",51,Vegan,56,132,528,non
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",36,Vegan,16,132,425,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",10,Vegan,41,137,725,non
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",29,Vegan,30,151,500,Not suitable for nut allergy patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",30,Vegan,69,151,648,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",18,Vegetarian,61,175,567,Avoid for gastric patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",58,Vegetarian,34,164,458,Not suitable for nut allergy patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",43,Vegan,59,157,512,non
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",13,Non-Veg,64,123,701,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",31,Vegan,70,131,672,non
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",22,Vegan,16,139,450,May not be suitable for kids under 10
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",40,Vegetarian,22,130,758,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",40,Non-Veg,23,160,740,Avoid for high cholesterol patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",60,Vegetarian,55,181,423,Avoid for gastric patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",13,Vegetarian,66,146,592,non
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",10,Vegan,71,125,500,Not suitable for nut allergy patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",58,Non-Veg,62,125,767,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",9,Vegan,63,169,715,non
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",54,Vegetarian,62,134,671,non
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",41,Vegetarian,32,125,495,non
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",6,Vegan,38,130,728,Not suitable for nut allergy patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",31,Non-Veg,27,161,560,Avoid for high cholesterol patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",39,Vegan,57,153,780,Not suitable for nut allergy patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",24,Non-Veg,54,165,479,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",8,Vegan,32,158,428,May not be suitable for kids under 10
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",59,Vegetarian,22,145,442,non
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",46,Vegetarian,56,157,499,non
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",15,Vegan,31,177,718,May not be suitable for kids under 10
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",9,Vegan,41,144,696,non
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",24,Vegetarian,52,175,670,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",30,Vegan,54,145,735,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",54,Vegetarian,21,124,760,Avoid for gastric patients
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",23,Non-Veg,31,149,742,Avoid for high cholesterol patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",31,Vegetarian,23,142,645,Avoid for gastric patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",27,Vegetarian,65,125,751,Not suitable for nut allergy patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",57,Vegetarian,24,134,441,Not suitable for nut allergy patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",40,Vegetarian,46,122,543,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",37,Vegan,31,132,468,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",7,Non-Veg,63,166,585,Avoid for high cholesterol patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",57,Non-Veg,60,177,663,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",41,Vegan,32,160,751,May not be suitable for kids under 10
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",13,Vegan,63,140,509,May not be suitable for kids under 10
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",6,Non-Veg,26,138,617,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",35,Non-Veg,74,184,451,Avoid for high cholesterol patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",5,Vegetarian,65,180,430,non
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",22,Vegetarian,31,127,412,May not be suitable for kids under 10
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",24,Non-Veg,50,174,544,Avoid for high cholesterol patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",59,Vegetarian,60,170,446,May not be suitable for kids under 10
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",24,Vegetarian,15,131,509,May not be suitable for kids under 10
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",55,Vegetarian,65,160,576,May not be suitable for kids under 10
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",40,Non-Veg,18,177,620,Avoid for high cholesterol patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",39,Vegan,65,127,769,Not suitable for nut allergy patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",48,Vegan,75,166,447,non
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",30,Non-Veg,24,138,499,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",7,Vegetarian,49,125,520,Not suitable for nut allergy patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",36,Non-Veg,15,131,695,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",49,Vegan,51,168,464,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",54,Vegetarian,59,163,654,Not suitable for nut allergy patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",16,Non-Veg,28,167,659,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",40,Vegan,67,170,577,non
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",48,Vegetarian,17,184,456,Avoid for gastric patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",9,Vegetarian,42,138,639,non
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",9,Non-Veg,32,140,598,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",23,Vegetarian,33,168,700,Not suitable for nut allergy patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",42,Vegetarian,19,122,683,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",34,Non-Veg,57,138,501,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",47,Vegan,60,155,616,non
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",7,Vegetarian,64,167,591,Not suitable for nut allergy patients
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",16,Non-Veg,23,134,766,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",19,Vegetarian,63,171,692,Not suitable for nut allergy patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",52,Non-Veg,50,159,483,Avoid for high cholesterol patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",53,Non-Veg,60,132,446,Avoid for high cholesterol patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",47,Non-Veg,30,143,415,Avoid for high cholesterol patients
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",9,Vegan,25,121,647,Not suitable for nut allergy patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",24,Vegetarian,54,137,554,Avoid for gastric patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",23,Vegan,31,120,457,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",52,Non-Veg,60,122,545,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",47,Vegan,51,153,638,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",44,Non-Veg,54,170,673,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",54,Vegetarian,47,132,439,Not suitable for nut allergy patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",34,Vegetarian,47,120,486,May not be suitable for kids under 10
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",41,Non-Veg,72,130,571,Avoid for high cholesterol patients
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",11,Vegetarian,23,152,455,May not be suitable for kids under 10
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",6,Non-Veg,16,138,660,Avoid for high cholesterol patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",36,Non-Veg,30,150,587,Avoid for high cholesterol patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",26,Vegetarian,54,122,556,non
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",19,Vegan,52,171,752,Not suitable for nut allergy patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",12,Non-Veg,36,163,710,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",11,Vegan,64,133,765,May not be suitable for kids under 10
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",37,Vegan,58,173,464,May not be suitable for kids under 10
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",13,Non-Veg,16,159,776,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",40,Vegan,54,169,482,May not be suitable for kids under 10
+Lunch,Black Kavuni Rice Salad,"Black Kavuni Rice, Avocado, Cucumber, Walnuts",54,Vegan,71,183,443,Not suitable for nut allergy patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",47,Non-Veg,25,165,661,Avoid for high cholesterol patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",35,Vegetarian,19,121,645,non
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",15,Non-Veg,54,170,481,Avoid for high cholesterol patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",57,Non-Veg,27,150,477,Avoid for high cholesterol patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",33,Vegetarian,15,152,517,non
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",19,Vegetarian,36,164,702,May not be suitable for kids under 10
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",31,Vegan,73,143,647,non
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",33,Non-Veg,74,127,620,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",51,Vegetarian,69,148,763,Not suitable for nut allergy patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",7,Non-Veg,35,121,467,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",48,Vegetarian,63,151,591,Not suitable for nut allergy patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",16,Non-Veg,58,155,788,Avoid for high cholesterol patients
+Lunch,Seeraga Samba Veg Pulao,"Seeraga Samba Rice, Green Peas, Carrot, Cashews",10,Vegetarian,57,156,651,Not suitable for nut allergy patients
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",56,Vegetarian,32,166,737,non
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",19,Vegan,57,145,688,non
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",43,Vegetarian,37,181,688,non
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",8,Non-Veg,43,142,416,Avoid for high cholesterol patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",46,Vegetarian,15,160,662,Avoid for gastric patients
+Lunch,Foxtail Millet Vegetable Biryani,"Foxtail Millet, Carrot, Beans, Cauliflower",6,Vegetarian,19,124,726,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",15,Non-Veg,47,127,721,Avoid for high cholesterol patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",8,Non-Veg,20,121,791,Avoid for high cholesterol patients
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",14,Non-Veg,64,135,707,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",18,Vegan,68,169,528,non
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",26,Non-Veg,52,183,493,Avoid for high cholesterol patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",45,Non-Veg,20,174,503,Avoid for high cholesterol patients
+Lunch,Chicken Biryani with Seeraga Samba,"Chicken, Seeraga Samba Rice, Cloves, Ginger",57,Non-Veg,15,136,695,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",11,Non-Veg,53,133,737,Avoid for high cholesterol patients
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",24,Vegan,68,181,623,non
+Lunch,Little Millet Lemon Rice,"Little Millet, Lemon Juice, Curry Seeds, Cumin",16,Vegan,53,126,613,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",38,Vegan,30,138,561,non
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",13,Non-Veg,56,163,765,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",45,Vegan,17,132,499,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",28,Vegan,51,157,500,non
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",21,Non-Veg,56,162,695,Avoid for high cholesterol patients
+Lunch,Navara Rice Taro Root Curry,"Navara Rice, Taro Root, Sunflower Seeds",45,Vegan,29,139,514,May not be suitable for kids under 10
+Lunch,Chicken Curry with Red Rice,"Chicken, Red Rice, Onion, Tomato, Spices",45,Non-Veg,74,184,663,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",39,Non-Veg,45,166,560,Avoid for high cholesterol patients
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",31,Non-Veg,62,141,713,Avoid for high cholesterol patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",39,Vegan,47,149,436,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",40,Vegan,23,182,800,non
+Lunch,Egg Curry with Brown Rice,"Egg, Brown Rice, Cumin",50,Non-Veg,73,184,561,Avoid for high cholesterol patients
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",18,Vegan,67,180,613,non
+Lunch,Red Rice Vegetable Stew,"Red Rice, Bottle Gourd, Beans, Pumpkin Seeds",34,Vegan,30,175,520,non
+Lunch,Brown Rice Veg Khichdi,"Brown Rice, Moong Dal, Pumpkin, Ghee",30,Vegetarian,24,120,602,May not be suitable for kids under 10
+Lunch,Navara Rice Sambar,"Navara Rice, Toor Dal, Drumstick, Brinjal",44,Vegetarian,64,133,448,non
+Lunch,Fish Curry with Mapillai Samba Rice,"Fish, Mapillai Samba Rice, Coconut",15,Non-Veg,68,140,776,Avoid for high cholesterol patients
+Lunch,Fish Fry with Navara Rice,"Fish, Navara Rice, Ghee",49,Non-Veg,19,123,560,Avoid for high cholesterol patients
+Lunch,Kodo Millet Curd Rice,"Kodo Millet, Curd, Cucumber, Pomegranate",51,Vegetarian,20,183,572,Avoid for gastric patients
+Lunch,Foxtail Millet Coconut Curry,"Foxtail Millet, Coconut, Ghee",22,Vegan,28,173,478,non
